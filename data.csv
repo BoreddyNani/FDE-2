@@ -1,0 +1,51 @@
+unitId,Type,Base,Status,Last Maintenance,Next Maintenance,Anomaly
+UNIT-001,M109 Paladin,Eglin AFB,Maintenance,2026-01-13,2026-09-03,False
+UNIT-002,HMMWV,NAS Jacksonville,Operational,2026-02-14,2026-08-09,False
+UNIT-003,Stryker,Patrick SFB,Operational,2026-02-04,2026-07-24,False
+UNIT-004,HMMWV,Camp Blanding,Maintenance,2026-01-24,2026-09-22,False
+UNIT-005,CH-47 Chinook,MacDill AFB,Critical,2026-01-31,2026-08-24,True
+UNIT-006,CH-47 Chinook,Camp Blanding,Operational,2026-01-19,2026-08-21,False
+UNIT-007,CH-47 Chinook,Patrick SFB,Maintenance,2026-01-10,2026-08-30,True
+UNIT-008,HMMWV,Camp Blanding,Maintenance,2026-01-29,2026-09-16,False
+UNIT-009,M109 Paladin,NAS Jacksonville,Maintenance,2026-03-03,2026-09-09,False
+UNIT-010,Stryker,MacDill AFB,Critical,2026-01-15,2026-09-12,False
+UNIT-011,M109 Paladin,MacDill AFB,Maintenance,2025-12-28,2026-08-11,False
+UNIT-012,CH-47 Chinook,NAS Jacksonville,Operational,2025-12-27,2026-08-15,False
+UNIT-013,Stryker,Eglin AFB,Maintenance,2026-05-11,2026-09-01,False
+UNIT-014,M1 Abrams,NAS Jacksonville,Operational,2026-05-07,2026-08-01,False
+UNIT-015,M1 Abrams,NAS Jacksonville,Operational,2026-04-23,2026-08-01,False
+UNIT-016,CH-47 Chinook,MacDill AFB,Maintenance,2026-02-17,2026-09-18,False
+UNIT-017,HMMWV,Camp Blanding,Operational,2026-04-28,2026-08-08,False
+UNIT-018,CH-47 Chinook,Eglin AFB,Critical,2026-02-04,2026-08-10,False
+UNIT-019,M109 Paladin,MacDill AFB,Operational,2026-06-06,2026-08-03,False
+UNIT-020,HMMWV,NAS Jacksonville,Operational,2026-06-02,2026-08-12,False
+UNIT-021,M109 Paladin,Camp Blanding,Maintenance,2026-04-14,2026-08-08,False
+UNIT-022,HMMWV,NAS Jacksonville,Critical,2026-05-14,2026-07-26,False
+UNIT-023,HMMWV,Camp Blanding,Operational,2026-02-19,2026-08-23,True
+UNIT-024,HMMWV,Patrick SFB,Critical,2026-01-01,2026-07-29,False
+UNIT-025,CH-47 Chinook,NAS Jacksonville,Critical,2025-12-29,2026-08-03,False
+UNIT-026,M1 Abrams,Patrick SFB,Maintenance,2026-05-20,2026-08-30,False
+UNIT-027,HMMWV,Camp Blanding,Critical,2026-05-30,2026-08-28,False
+UNIT-028,M1 Abrams,Patrick SFB,Operational,2026-01-09,2026-09-02,False
+UNIT-029,Stryker,Eglin AFB,Maintenance,2026-02-07,2026-09-08,False
+UNIT-030,M1 Abrams,Camp Blanding,Operational,2026-05-03,2026-09-19,False
+UNIT-031,CH-47 Chinook,Eglin AFB,Maintenance,2026-01-18,2026-08-07,False
+UNIT-032,Stryker,Eglin AFB,Operational,2026-02-19,2026-08-07,False
+UNIT-033,Stryker,NAS Jacksonville,Operational,2026-06-14,2026-08-25,False
+UNIT-034,HMMWV,Eglin AFB,Operational,2026-03-03,2026-07-24,False
+UNIT-035,HMMWV,Patrick SFB,Operational,2026-06-02,2026-08-10,False
+UNIT-036,M109 Paladin,Camp Blanding,Critical,2026-05-25,2026-08-29,False
+UNIT-037,M109 Paladin,Camp Blanding,Maintenance,2026-02-02,2026-09-19,False
+UNIT-038,HMMWV,Patrick SFB,Operational,2026-01-21,2026-08-19,False
+UNIT-039,HMMWV,Patrick SFB,Maintenance,2026-04-07,2026-08-06,False
+UNIT-040,Stryker,Eglin AFB,Critical,2026-03-05,2026-08-26,False
+UNIT-041,Stryker,Eglin AFB,Maintenance,2026-02-16,2026-08-14,False
+UNIT-042,Stryker,Camp Blanding,Operational,2026-06-18,2026-09-02,False
+UNIT-043,M109 Paladin,Patrick SFB,Maintenance,2026-02-21,2026-07-27,False
+UNIT-044,HMMWV,Patrick SFB,Maintenance,2026-03-04,2026-09-17,False
+UNIT-045,HMMWV,MacDill AFB,Maintenance,2026-02-18,2026-09-06,False
+UNIT-046,Stryker,Eglin AFB,Operational,2026-02-11,2026-08-27,True
+UNIT-047,CH-47 Chinook,Camp Blanding,Maintenance,2026-02-21,2026-08-01,False
+UNIT-048,HMMWV,Camp Blanding,Maintenance,2026-02-14,2026-07-27,False
+UNIT-049,HMMWV,Camp Blanding,Critical,2026-03-01,2026-08-05,False
+UNIT-050,HMMWV,Patrick SFB,Critical,2026-04-29,2026-07-30,False
